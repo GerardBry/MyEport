@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Briann Gerard C. Canuto — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Briann Gerard C. Canuto — Full Stack Developer">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background-effects">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home">Briann</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#works" class="nav-link">Works</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="name">Briann Gerard C. Canuto</h1>
+          <p class="role">Future Full Stack Developer</p>
+          <p class="tagline">"Building ideas into interactive realities."</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#works">See Works</a>
+            <a class="btn" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="images/profile.png" alt="Briann Gerard C. Canuto" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2>About</h2>
+          <p class="lead">A passionate Full Stack Developer with experience building modern web applications using JavaScript, PHP, HTML, and other technologies. I enjoy turning concepts into polished, performant user experiences.</p>
+
+          <div style="height:32px"></div>
+          <h3>Education & Timeline</h3>
+          <div class="timeline-progress">
+            <div class="timeline-bar"></div>
+            <div class="timeline-steps">
+              <div class="timeline-step">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2011-2017</div>
+                  <div class="timeline-title">Daet Elementary School</div>
+                  <div class="timeline-desc">Joined arts, painting and drawing during elementary grade</div>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2017-2021</div>
+                  <div class="timeline-title">Camarines Norte National Highschool</div>
+                  <div class="timeline-desc">Enrolled as drafting student, introductory class that teaches students the basics of technical drawing or drafting</div>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2021-2023</div>
+                  <div class="timeline-title">Camarines Norte Senior High School</div>
+                  <div class="timeline-desc">A consistent honor student under the STEM strand</div>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2023-Present</div>
+                  <div class="timeline-title">Camarines Norte State College</div>
+                  <div class="timeline-desc">Currently Enrolled as BSIS</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3>Skills</h3>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Java</span>
+            <span class="skill">Mysql</span>
+            <span class="skill">PHP</span>
+            <span class="skill">Git</span>
+          </div>
+
+          <h3>Interests</h3>
+          <p>Design systems, Graphics, Gaming, Books, and Music.</p>
+        </div>
+        <div class="about-visual">
+          <pre class="code-box">// favorite stack
+{
+  "frontend": "HTML, CSS",
+  "backend": "PHP, Java",
+  "db": "MySQL"
+}
+          </pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="works">
+      <div class="container">
+        <h2>Works</h2>
+        <p class="lead">Selected projects</p>
+
+        <div class="projects-grid">
+          <article class="card project" data-gallery="microdave" tabindex="0">
+            <div class="thumb" style="background-image:url('images/Microdave/1.png')"></div>
+            <div class="card-body">
+              <h3>MicroDave</h3>
+              <p>Short description: Website Design for Microdave.</p>
+              <div class="card-links">
+              </div>
+            </div>
+          </article>
+
+          <article class="card project" data-gallery="tshirt" tabindex="0">
+            <div class="thumb" style="background-image:url('images/Tshirt/1.png')"></div>
+            <div class="card-body">
+              <h3>BSIS Polo-Shirt</h3>
+              <p>Short description: Official BSIS Polo-Shirt (2024).</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-form">
+          <h2>Contact</h2>
+          <p class="lead">Have a project or want to say hello? Send a message.</p>
+          <form id="contactForm">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Send</button>
+            </div>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <aside class="contact-info">
+          <h3>Contact</h3>
+          <p>Email: <span class="email-card"><a id="emailLink" href="mailto:canutob500@gmail.com">canutob500@gmail.com</a></span></p>
+          <div class="socials">
+            <button id="toggleTheme" class="btn small">Toggle Theme</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Gallery Modal -->
+  <div id="galleryModal" class="gallery-modal" aria-hidden="true">
+    <button class="gallery-close" aria-label="Close gallery">✕</button>
+    <div class="gallery-inner">
+      <button class="gallery-prev" aria-label="Previous image">◀</button>
+      <div class="gallery-slide-wrap">
+        <ul class="gallery-slides" role="list">
+          <!-- slides inserted dynamically -->
+        </ul>
+      </div>
+      <button class="gallery-next" aria-label="Next image">▶</button>
+    </div>
+    <div class="gallery-caption"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Crafted by Briann Gerard C. Canuto © 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
